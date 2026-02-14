@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 function Login() {
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100">
@@ -49,11 +51,12 @@ function Login() {
 
         {/* Signup link */}
         <p className="text-center text-gray-500 mt-6">
-          Don’t have an account?{" "}
-          <span className="text-blue-600 cursor-pointer">
-            Sign up
-          </span>
-        </p>
+  Don’t have an account?{" "}
+  <Link to="/register" className="text-blue-600">
+    Sign up
+  </Link>
+</p>
+
 
       </div>
     </div>
